@@ -103,6 +103,12 @@ export const resourceGroups: ResourceGroup[] = [
       {
         items: [
           r(
+            "12/9/26 CCC x Open Sourcery Winter Social",
+            "12-9-26",
+            "form",
+            "PUBLIC"
+          ),
+          r(
             "11/24/26 CCC x Open Sourcery Advanced Git Workshop",
             "11-24-26",
             "form",
